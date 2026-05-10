@@ -1,0 +1,12 @@
+[
+  {
+    "titular": "Augusto",
+    "senha": "gugu",
+    "saldo": 10.0
+  },
+  {
+    "titular": "Augusto",
+    "senha": "Gugu",
+    "saldo": 20.0
+  }
+]
